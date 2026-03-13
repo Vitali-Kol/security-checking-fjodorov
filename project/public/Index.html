@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <div id="login-form">
+        <h2>Вход</h2>
+        <input type="text" id="name" placeholder="Логин">
+        <input type="password" id="password" placeholder="Пароль">
+        <button id="login-btn">Войти</button>
+        <p id="error-msg"></p>
+    </div>
+    <div id="cabinet" style="display:none;">
+        <p>Вы  <strong id="display-name"></strong></p>
+
+        <div id="admin-actions" style="display:none;">
+            <p>Админ-панель:</p>
+            <button id="admin-btn">Выполнить секретную команду</button>
+        </div>
+        <button id="logout-btn">Выйти</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
